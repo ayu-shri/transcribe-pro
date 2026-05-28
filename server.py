@@ -391,8 +391,9 @@ def run_backend():
 if __name__ == "__main__":
     node_env = os.environ.get("NODE_ENV", "development")
     if node_env == "production":
-        print("Starting FastAPI production server on http://localhost:3000")
-        uvicorn.run("server:app", host="0.0.0.0", port=3000)
+        port = int(os.environ.get("PORT", 3000))
+        print(f"Starting FastAPI production server on port {port}")
+        uvicorn.run("server:app", host="0.0.0.0", port=port)
     else:
         print("Starting development FastAPI backend on http://127.0.0.1:8000")
         backend_thread = threading.Thread(target=run_backend, daemon=True)

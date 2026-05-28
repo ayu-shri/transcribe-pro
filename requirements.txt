@@ -5,3 +5,4 @@ python-dotenv
 pydantic
 youtube-transcript-api
 deep-translator
+requests
