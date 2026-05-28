@@ -1,0 +1,6 @@
+{
+  "name": "Transcribe Pro",
+  "description": "High-accuracy YouTube video summaries and transcripts generated dynamically with Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
